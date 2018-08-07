@@ -106,7 +106,7 @@ function getAssetData(asset) {
             .then(function(result) {
                 var a = result.toJS();
                 assetData[asset] = {
-                    name: a.symbol.replace(
+                    symbol: a.symbol.replace(
                         /OPEN\.|BRIDGE\.|RUDEX\.|GDEX\.|BLOCK\./,
                         ""
                     ),

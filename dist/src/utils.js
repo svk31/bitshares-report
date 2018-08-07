@@ -19,7 +19,7 @@ function parseCurrency(amount) {
     var fullAmount = amount.amount / precisionRatio;
     return {
         amount: fullAmount,
-        currency: asset.name,
+        currency: asset.symbol,
         asset_id: amount.asset_id
     };
 }
